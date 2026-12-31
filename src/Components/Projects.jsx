@@ -17,7 +17,7 @@ function Projects() {
         "A responsive storefront experience with reusable product layouts, mobile-friendly interface decisions, and modern presentation patterns.",
       tech: "HTML • CSS",
       github: "https://github.com/itsmesanthu",
-      demo: "https://github.com/itsmesanthu",
+      demo: "https://shopbroh-c5iovf1dq-itsmesanthus-projects.vercel.app/",
     },
   ];
 
